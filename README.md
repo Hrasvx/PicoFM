@@ -1,13 +1,14 @@
 # PicoFM
 
+I'd like to add that this is vibe coded, took cca 5mins.
+
 FM transmitter on a pi pico w.
 
 Flash **`../picow-bt-fm.uf2`** (Pico W)
 
 RF comes out on **GPIO21**.
 
-**I don't recommend connecting an antenna to GPIO21 AS THAT COULD BE ILLEGAL**
-since it extends the transmit distance.
+**connecting an antenna on gpio21 could be illegal**
 
 HUGE thanks to [THIS GUY](https://github.com/kaduhi/pico-fractional-pll) for
 sharing his beautiful work.
